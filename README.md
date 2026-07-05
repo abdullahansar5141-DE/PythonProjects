@@ -1,0 +1,1 @@
+A robust Bank Management System built with Python that demonstrates advanced OOP concepts. This application simulates core banking operations—handling secure account generation, PIN validation, and safe balance updates. It leverages inheritance, encapsulation, and property decorators to ensure a clean, modular, and secure code structure.
